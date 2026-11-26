@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>চুপ কথা (Chup Kotha) – A private space to be heard</title>
+<meta name="description" content="Chup Kotha is a private, non-judgmental listening space. Not therapy or medical care. চুপ কথা – কোনো বিচার নয়, কোনো চাপ নয়।">
+<meta property="og:title" content="চুপ কথা · Chup Kotha">
+<meta property="og:description" content="Your words matter. We’re here to listen. তোমার কথা, তোমার মতো করেই।">
+<meta property="og:type" content="website"><meta property="og:url" content="__SITE__/"><meta property="og:image" content="__SITE__/og.png"><meta property="og:image:alt" content="Chup Kotha: Your words matter. We\u2019re here to listen."><meta property="og:locale" content="bn_BD"><meta property="og:locale:alternate" content="en_US"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="__SITE__/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{--p:#5d7864;--pbtn:#4f6a56;--bg:#F7F5EF;--sec:#E7EDE5;--tx:#28352E;--ac:#D4A88C;--w:#fff;--mut:#55655b;--bd:#d6ddd3;--sh:0 6px 24px rgba(40,53,46,.08);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--p:#9bb5a2;--pbtn:#9bb5a2;--bg:#1b231e;--sec:#26312a;--tx:#eef1ea;--ac:#D4A88C;--w:#222c26;--mut:#b4c0b7;--bd:#3a463e;--sh:0 6px 24px rgba(0,0,0,.3);color-scheme:dark}}
+:root[data-theme="dark"]{--p:#9bb5a2;--pbtn:#9bb5a2;--bg:#1b231e;--sec:#26312a;--tx:#eef1ea;--ac:#D4A88C;--w:#222c26;--mut:#b4c0b7;--bd:#3a463e;--sh:0 6px 24px rgba(0,0,0,.3);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;font-size:17px;line-height:1.7}
+h1,h2,h3{font-family:"Newsreader","Hind Siliguri",Georgia,serif;font-weight:500;line-height:1.3;margin:0 0 .5em}
+h1{font-size:clamp(1.9rem,6vw,3.2rem)}h2{font-size:clamp(1.5rem,4vw,2.2rem)}h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--pbtn)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:0;background:var(--w);padding:.6rem 1rem;z-index:20}.skip:focus{left:8px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--bd);padding-top:env(safe-area-inset-top,0px)}
+nav{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);font-family:"Newsreader","Hind Siliguri",serif;font-size:1.25rem;margin-right:auto}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{display:block;padding:8px 10px;text-decoration:none;color:var(--tx);border-radius:8px;font-size:.95rem}
+nav ul a:hover{background:var(--sec)}
+@media(max-width:720px){nav ul{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:6px}nav ul a{white-space:nowrap}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:999px;border:2px solid var(--pbtn);background:var(--pbtn);color:#fff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+:root:not([data-theme="light"]) .btn{color:#14201a}
+@media (prefers-color-scheme:light){.btn{color:#fff}}
+.btn:hover{transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--tx)}
+.btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed;transform:none}
+.hero{display:grid;gap:36px;align-items:center;padding-top:48px}
+@media(min-width:820px){.hero{grid-template-columns:1.2fr .8fr}}
+.hero .lead{font-size:1.1rem;color:var(--mut)}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.alt{background:var(--sec)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--w);border:1px solid var(--bd);border-radius:22px;padding:24px;box-shadow:var(--sh);display:flex;flex-direction:column}
+.card ul{padding-left:1.1em;margin:0 0 1em;color:var(--mut)}
+.card .btn{margin-top:auto;align-self:flex-start}
+.tag{display:inline-block;font-size:.85rem;border-radius:999px;padding:2px 12px;background:var(--sec);color:var(--tx);margin-bottom:10px;align-self:flex-start;border:1px solid var(--bd)}
+.card.off{background:transparent;box-shadow:none;border-style:dashed}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.steps li{counter-increment:s;display:flex;gap:16px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;width:40px;height:40px;border-radius:50%;background:var(--pbtn);color:var(--bg);display:grid;place-items:center;font-weight:600}
+.quote{font-family:"Newsreader","Hind Siliguri",serif;font-size:clamp(1.3rem,3.5vw,1.8rem);border-left:4px solid var(--ac);padding-left:18px;margin:0 0 28px}
+.beliefs{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));list-style:none;padding:0;margin:0}
+.beliefs li{background:var(--w);border-radius:16px;padding:16px 18px;border:1px solid var(--bd)}
+details{background:var(--w);border:1px solid var(--bd);border-radius:16px;margin-bottom:10px;padding:0 18px}
+summary{cursor:pointer;padding:14px 0;font-weight:600;list-style-position:outside}
+details p{color:var(--mut)}
+.safety{border:2px solid var(--ac);border-radius:20px;padding:20px 22px;background:var(--w)}
+label{display:block;font-weight:500;margin:14px 0 4px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--bd);background:var(--w);color:var(--tx);font:inherit}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.chk input{width:22px;min-height:22px;margin-top:5px}
+form{max-width:560px}
+#status{margin-top:14px;min-height:1.5em;font-weight:500}
+footer{border-top:1px solid var(--bd);padding:40px 0 56px;color:var(--mut);font-size:.95rem}
+footer .cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer a{display:block;padding:3px 0}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap"><nav aria-label="Main">
+<a class="brand" href="#home" aria-label="Chup Kotha home">
+<svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H18l-7 6v-6a6 6 0 0 1-5-6z" fill="#718B78"/><path d="M22 22a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6v8a6 6 0 0 1-5 6v6l-7-6h-4a6 6 0 0 1-6-6z" fill="#D4A88C" opacity=".92"/></svg>
+<span>চুপ কথা</span></a>
+<ul>
+<li><a href="#home">Home</a></li><li><a href="#how">How it works</a></li><li><a href="#options">Options</a></li><li><a href="#about">About</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<a class="btn" href="#contact">Let’s talk</a>
+</nav></div></header>
+
+<main id="main">
+<section id="home" class="wrap hero">
+<div>
+<h1>তোমার কথা শোনার জন্য কেউ একজন আছে।</h1>
+<p class="lead">কিছু কথা বলা কঠিন। কিছু অনুভূতি বছরের পর বছর নিজের ভেতরে জমে থাকে। এখানে তুমি নিজের মতো করে কথা বলতে পারো। কোনো বিচার নয়, কোনো চাপ নয়।</p>
+<p><em>Your words matter. We’re here to listen.</em> · তোমার কথা, তোমার মতো করেই।</p>
+<div class="row"><a class="btn" href="#contact">Start a conversation</a><a class="btn ghost" href="#how">Explore how it works</a></div>
+</div>
+<svg viewBox="0 0 320 280" role="img" aria-label="Two overlapping speech bubbles, a quiet picture of two people connecting" style="width:100%;max-width:380px;justify-self:center">
+<circle cx="160" cy="140" r="128" fill="var(--sec)"/>
+<path d="M60 90a22 22 0 0 1 22-22h86a22 22 0 0 1 22 22v50a22 22 0 0 1-22 22h-60l-34 28v-28a22 22 0 0 1-14-20z" fill="#718B78"/>
+<path d="M130 150a22 22 0 0 1 22-22h86a22 22 0 0 1 22 22v44a22 22 0 0 1-16 21v26l-34-26h-58a22 22 0 0 1-22-21z" fill="#D4A88C"/>
+<circle cx="102" cy="116" r="5" fill="#F7F5EF"/><circle cx="126" cy="116" r="5" fill="#F7F5EF"/><circle cx="150" cy="116" r="5" fill="#F7F5EF"/>
+</svg>
+</section>
+
+<section id="how" class="alt"><div class="wrap">
+<h2>How it works</h2>
+<ol class="steps">
+<li><div><h3>Choose how you want to communicate</h3><p>Text, voice, or an online meeting. Pick whatever feels comfortable.</p></div></li>
+<li><div><h3>Select an available option</h3><p>Some options are open now; others are not available yet, and we say so plainly.</p></div></li>
+<li><div><h3>Start a respectful, private conversation</h3><p>Go at your own pace. You can stop whenever you want.</p></div></li>
+</ol></div></section>
+
+<section id="options" class="wrap">
+<h2>Communication options</h2>
+<p>This is listening and general emotional support, not therapy or medical care.</p>
+<div class="grid">
+<article class="card"><span class="tag">Available</span><h3>Text</h3><ul><li>Free initial text conversation</li><li>Opens WhatsApp or your messaging app</li><li>You never need to share personal or sensitive details</li></ul><a class="btn" data-ch="wa" href="#contact">Message on WhatsApp</a></article>
+<article class="card"><span class="tag">Coming later</span><h3>Voice</h3><ul><li>Proposed rate: ৳200/hour</li><li>Not yet offered: pending adult supervision and review</li></ul><a class="btn ghost" href="#contact">Request a call</a></article>
+<article class="card"><span class="tag">By appointment</span><h3>Online meeting</h3><ul><li>WhatsApp or Google Meet</li><li>Links are shared only after an approved appointment</li></ul><a class="btn ghost" data-ch="meet" href="#contact">Join approved meeting</a></article>
+<article class="card off"><span class="tag">Not available</span><h3>In person</h3><ul><li>Booking and payment are switched off</li><li>Stays off until supervision, review and safety arrangements are in place</li></ul><span class="btn ghost" aria-disabled="true">Not available</span></article>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap">
+<p class="quote">Sometimes, people don’t need advice. They just need someone who will listen without judging them.</p>
+<h2>Why this space exists</h2>
+<ul class="beliefs"><li>You deserve to be heard.</li><li>Your feelings deserve respect.</li><li>You don’t have to share everything.</li><li>You can communicate at your own pace.</li></ul>
+</div></section>
+
+<section id="privacy" class="wrap">
+<h2>Privacy and trust</h2>
+<div class="grid">
+<div class="card"><h3>What we do</h3><ul><li>Collect only what’s needed to reply to you</li><li>Ask for consent before keeping contact details</li><li>Not record conversations by default</li></ul></div>
+<div class="card"><h3>What we don’t do</h3><ul><li>Show conversations publicly</li><li>Use your story for marketing</li><li>Promise absolute confidentiality</li></ul></div>
+<div class="card"><h3>Limits of confidentiality</h3><p style="color:var(--mut)">If someone is in immediate danger, or the law requires it, we may need to involve others. We will explain this before it matters, not after.</p></div>
+</div></section>
+
+<section class="wrap" style="padding-top:0"><div class="safety" id="safety">
+<h3>If you may be in immediate danger</h3>
+<p>Call Bangladesh’s national emergency number <strong>999</strong>, or go to the nearest hospital. If you’re thinking about harming yourself, please contact a qualified mental health professional or someone you trust right now. Chup Kotha cannot diagnose, treat or provide crisis care.</p>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Is this professional therapy?</summary><p>No. Chup Kotha offers non-clinical listening and general support. It doesn’t diagnose, treat or give treatment plans.</p></details>
+<details><summary>Is my conversation private?</summary><p>We keep it as private as we can and don’t record by default. We can’t promise absolute confidentiality; see the limits above.</p></details>
+<details><summary>Do I have to share my identity?</summary><p>No. A first name, or none, is fine. Share contact details only if you want a reply.</p></details>
+<details><summary>Can I stop whenever I want?</summary><p>Yes, at any time and without explanation.</p></details>
+<details><summary>How does text communication work?</summary><p>Tap “Message on WhatsApp” or send the contact form. Your app opens with a short, non-sensitive message you can edit.</p></details>
+<details><summary>What if I need professional support?</summary><p>We’ll encourage you to reach a qualified mental health professional and can help you work out the next step. Some situations are beyond what a listener should handle.</p></details>
+</div></section>
+
+<section id="contact" class="wrap">
+<h2>Let’s talk</h2>
+<p>Please don’t describe trauma, abuse or medical history here. Just tell us how to reach you.</p>
+<div class="row" style="margin:0 0 8px"><a class="btn" data-ch="call" href="#contact">Call</a><a class="btn ghost" data-ch="sms" href="#contact">SMS</a><a class="btn ghost" data-ch="wa" href="#contact">WhatsApp</a></div>
+<form id="f" novalidate>
+<label for="n">Preferred name (optional)</label><input id="n" autocomplete="given-name">
+<label for="m">Preferred contact method</label>
+<select id="m"><option value="wa">WhatsApp</option><option value="sms">SMS</option><option value="call">Phone call</option><option value="email">Email</option></select>
+<label for="c">Contact information (only if you want us to reach out)</label><input id="c" autocomplete="off">
+<label for="a">General availability</label><input id="a" placeholder="e.g. weekday evenings">
+<label class="chk"><input type="checkbox" id="ok"><span>I agree that Chup Kotha may use the details above only to reply to this request.</span></label>
+<div class="row"><button class="btn" type="submit">Send request</button></div>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+</section>
+</main>
+
+<footer><div class="wrap"><div class="cols">
+<div><strong>চুপ কথা · Chup Kotha</strong><br>Your words matter. We’re here to listen.</div>
+<div><a href="#how">How it works</a><a href="#options">Options</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
+<div><a href="/privacy">Privacy policy</a><a href="#safety">Safety disclaimer</a><a href="/terms">Terms of service</a></div>
+<div id="info">Contact details will appear once configured.</div>
+</div>
+<p style="margin-top:24px;max-width:none">Chup Kotha is not a medical, psychiatric or therapy service. Privacy Policy and Terms of Service drafts need legal review before launch.</p>
+</div></footer>
+
+<script>
+// Fill these in. Empty values keep the related buttons inactive; nothing is invented.
+var CONFIG={BUSINESS_PHONE:"",BUSINESS_WHATSAPP:"",BUSINESS_EMAIL:"",GOOGLE_MEET_LINK:""};
+var digits=function(s){return s.replace(/[^\d]/g,"")};
+var MSG="Hello, I’d like to start a conversation.";
+function link(k){
+ if(k==="wa"&&CONFIG.BUSINESS_WHATSAPP)return"https://wa.me/"+digits(CONFIG.BUSINESS_WHATSAPP)+"?text="+encodeURIComponent(MSG);
+ if(k==="sms"&&CONFIG.BUSINESS_PHONE)return"sms:"+CONFIG.BUSINESS_PHONE+"?body="+encodeURIComponent(MSG);
+ if(k==="call"&&CONFIG.BUSINESS_PHONE)return"tel:"+CONFIG.BUSINESS_PHONE;
+ if(k==="email"&&CONFIG.BUSINESS_EMAIL)return"mailto:"+CONFIG.BUSINESS_EMAIL+"?subject="+encodeURIComponent("Contact request")+"&body="+encodeURIComponent(MSG);
+ if(k==="meet"&&CONFIG.GOOGLE_MEET_LINK)return CONFIG.GOOGLE_MEET_LINK;
+ return"";
+}
+document.querySelectorAll("[data-ch]").forEach(function(a){
+ var h=link(a.dataset.ch);
+ if(h){a.href=h;if(a.dataset.ch==="wa"||a.dataset.ch==="meet")a.target="_blank";a.rel="noopener"}
+ else{a.addEventListener("click",function(e){e.preventDefault();var s=document.getElementById("status");s.textContent="This channel isn’t set up yet. Please use the contact form.";document.getElementById("contact").scrollIntoView()})}
+});
+var info=[];if(CONFIG.BUSINESS_EMAIL)info.push(CONFIG.BUSINESS_EMAIL);if(CONFIG.BUSINESS_PHONE)info.push(CONFIG.BUSINESS_PHONE);
+if(info.length)document.getElementById("info").textContent=info.join(" / ");
+document.getElementById("f").addEventListener("submit",function(e){
+ e.preventDefault();var s=document.getElementById("status");
+ if(!document.getElementById("ok").checked){s.textContent="Please tick the consent box so we know it’s okay to use your details.";return}
+ var nm=document.getElementById("n").value.trim(),av=document.getElementById("a").value.trim();
+ MSG="Hello, I’d like to talk."+(nm?" My name is "+nm+".":"")+(av?" I’m usually free: "+av+".":"");
+ var m=document.getElementById("m").value;
+ fetch("/api/request",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:nm,method:m,contact:document.getElementById("c").value,availability:av,consent:true})}).then(function(r){
+  if(r.ok){s.textContent="Thank you. Your request was received and we will reply by your chosen method.";document.getElementById("f").reset();return}
+  throw 0}).catch(function(){
+  var h=link(m);
+  if(!h){s.textContent="Sending isn\u2019t set up yet. The site owner needs to add contact settings first.";return}
+  s.textContent="Opening your app. You can edit the message before sending.";window.open(h,"_self")});
+});
+</script>
+</body>
+</html>
